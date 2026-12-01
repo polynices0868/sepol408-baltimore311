@@ -1,0 +1,13 @@
+black_group,request_group,requests,median_days,share_over_30d,overdue_share
+"Majority
+Black",pothole,3747,0.9145,0.0016,0.0961
+"Majority
+Black",streetlight_bge,5356,1.263,0.1378,0.2957
+"Majority
+Black",streetlight_city,136,1.1914,0.0074,0.0441
+"Not majority
+Black",pothole,3784,1.0028,0.0011,0.1562
+"Not majority
+Black",streetlight_bge,2835,1.272,0.1439,0.2885
+"Not majority
+Black",streetlight_city,174,1.2304,0.0115,0.046

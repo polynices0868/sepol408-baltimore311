@@ -1,0 +1,17 @@
+{
+  "best_cv": "Type-specific RF",
+  "cv_log_rmse_mean": {
+    "Pooled RF": 1.0840744102222455,
+    "Type-specific RF": 1.0832413148618314
+  },
+  "cv_log_rmse_sd": {
+    "Pooled RF": 0.02449992435627844,
+    "Type-specific RF": 0.024168500584104295
+  },
+  "best_se": 0.010808482044060114,
+  "threshold": 1.0940497969058915,
+  "mean_diff_split_minus_pooled": -0.0008330953604140934,
+  "selected": "Pooled RF",
+  "rule": "Training 5-fold CV log RMSE only. Keep the simpler pooled RF if it lies within one standard error of the lowest mean. Heuristic, not a significance test. Same rule and order as Member 2.",
+  "tuning": "None. Both designs reuse common.PARAMS[\"Pooled RF\"]."
+}

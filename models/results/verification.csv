@@ -1,0 +1,4 @@
+check,status,prediction_rows
+OOF metrics independently recomputed; City predictions identical; IDs match split,PASS,89775
+Test metrics independently recomputed; City predictions identical; IDs match split,PASS,16035
+"Input data, IDs, counts, missingness and tract totals checked in prepare_data.py",PASS,16032

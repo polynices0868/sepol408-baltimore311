@@ -1,0 +1,5 @@
+request_group,n,rmse_log,r2_log,mae_days,medae_days,bias_days
+ALL,3207,1.106,0.142,11.218,1.39,-9.15
+pothole,1496,0.433,0.242,1.106,0.373,-0.545
+streetlight_bge,1650,1.478,0.048,20.488,3.027,-17.014
+streetlight_city,61,0.771,0.118,8.466,0.65,-7.485

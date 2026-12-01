@@ -1,0 +1,4 @@
+request_group,raw,clean,deleted,duplicate_status,open_or_no_close,transferred,negative_wait,missing_coordinates,unmatched_tract,matched
+pothole,8487,7540,0,746,0,201,0,0,9,7531
+streetlight_bge,9315,8551,9,542,150,62,0,1,360,8191
+streetlight_city,1557,310,0,75,0,1172,0,0,0,310

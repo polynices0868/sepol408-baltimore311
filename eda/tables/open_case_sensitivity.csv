@@ -1,0 +1,4 @@
+request_group,eligible_before_geography,closed,open_or_no_close,open_pct,closed_median_days,median_lower_days,median_upper_days
+pothole,7540,7540,0,0.000000,0.963791,0.963791,0.963791
+streetlight_bge,8702,8552,150,1.723742,1.239479,1.209942,1.275064
+streetlight_city,310,310,0,0.000000,1.220203,1.220203,1.220203

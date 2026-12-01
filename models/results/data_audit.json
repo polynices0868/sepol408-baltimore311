@@ -1,0 +1,22 @@
+{
+  "clean_rows": 16401,
+  "matched_rows": 16032,
+  "tracts": 199,
+  "type_counts": {
+    "streetlight_bge": 8191,
+    "pothole": 7531,
+    "streetlight_city": 310
+  },
+  "duplicate_zip_contents_identical": true,
+  "per_tract_type_counts_match": true,
+  "per_tract_mean_wait_match": true,
+  "previous_reconstruction_match": true,
+  "source_sha256": {
+    "clean": "6092a095812cc1578c1489cca385272a897d8666e23db664d17c99f46f9d6562",
+    "duplicate": "6092a095812cc1578c1489cca385272a897d8666e23db664d17c99f46f9d6562",
+    "tract": "d1a8c9b41b89535399b0013d0d68a22397b2d6effe36877e8e19bc1c7c469c89",
+    "boundary": "d5f56e491c91da8f69599b4928943740e045b5337162757f4e27d166d7ddb7c8",
+    "reference": "632f5bf5183530909f02056fbb66caac72e05d7c926fd312659d9e11fc0894de"
+  },
+  "model_input_sha256": "df948a9d36aaf9328d155adaa3bb33fd505101c637c9552de155ecb920712a05"
+}

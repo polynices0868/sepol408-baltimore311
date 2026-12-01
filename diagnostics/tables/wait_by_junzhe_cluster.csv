@@ -1,0 +1,10 @@
+cluster,request_group,requests,median_days,share_over_30d,overdue
+"A. Majority-Black, higher poverty",pothole,3366,0.9268,0.0015,0.1007
+"A. Majority-Black, higher poverty",streetlight_bge,4735,1.2573,0.1337,0.2927
+"A. Majority-Black, higher poverty",streetlight_city,135,1.2268,0.0074,0.0444
+"B. Lower poverty, mostly non-Black",pothole,3491,0.9716,0.0011,0.1404
+"B. Lower poverty, mostly non-Black",streetlight_bge,3069,1.3237,0.1502,0.2978
+"B. Lower poverty, mostly non-Black",streetlight_city,171,1.2258,0.0117,0.0468
+C. Hispanic enclave,pothole,674,1.1003,0.0015,0.181
+C. Hispanic enclave,streetlight_bge,387,0.8775,0.1344,0.2636
+C. Hispanic enclave,streetlight_city,4,1.1628,0.0,0.0

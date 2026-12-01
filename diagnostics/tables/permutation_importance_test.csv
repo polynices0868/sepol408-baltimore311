@@ -1,0 +1,17 @@
+input,rmse_increase,sd,subset
+request_group,0.1297,0.0067,All test requests
+season,0.0309,0.005,All test requests
+weekday,0.022,0.0018,All test requests
+time_of_day,0.0111,0.0015,All test requests
+origin,0.0047,0.0012,All test requests
+pct_families_under50k,0.008,0.0013,All test requests
+pct_black_nonhispanic,0.0087,0.0017,All test requests
+pct_hispanic,0.0068,0.001,All test requests
+request_group,0.0,0.0,BGE test requests
+season,0.0353,0.0069,BGE test requests
+weekday,0.0083,0.0026,BGE test requests
+time_of_day,0.0061,0.002,BGE test requests
+origin,0.0053,0.0019,BGE test requests
+pct_families_under50k,0.01,0.0026,BGE test requests
+pct_black_nonhispanic,0.0098,0.0028,BGE test requests
+pct_hispanic,0.0079,0.0024,BGE test requests

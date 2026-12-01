@@ -1,0 +1,4 @@
+cluster,pothole,streetlight_bge,streetlight_city
+"A. Majority-Black, higher poverty",0.409,0.575,0.016
+"B. Lower poverty, mostly non-Black",0.519,0.456,0.025
+C. Hispanic enclave,0.633,0.363,0.004

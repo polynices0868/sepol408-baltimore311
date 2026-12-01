@@ -1,0 +1,4 @@
+cluster,test_requests,median_abs_err_days,mean_abs_err_days,mean_bias_days,rmse_log,share_actual_over_30d
+"A. Majority-Black, higher poverty",1641.0,1.527,12.33,-10.155,1.153,0.083
+"B. Lower poverty, mostly non-Black",1341.0,1.296,9.98,-7.982,1.055,0.066
+C. Hispanic enclave,225.0,0.937,10.478,-8.785,1.048,0.062

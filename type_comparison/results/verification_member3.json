@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "tolerance": 1e-09,
+  "checks": {
+    "oof_rows_equal_training_set": true,
+    "oof_fold_ids_match_splits": true,
+    "test_rows_equal_test_set": true,
+    "oof_city_identical": true,
+    "oof_split_differs_for_pothole_bge": true,
+    "test_city_identical": true,
+    "test_split_differs_for_pothole_bge": true,
+    "fold_type_metrics_recomputed": true,
+    "test_metrics_recomputed": true,
+    "overall_rmse_is_request_weighted": true,
+    "m2_paired_comparison_match": true,
+    "m2_cv_by_type_match": true,
+    "m2_test_metrics_match": true,
+    "m2_cv_summary_match": true,
+    "m2_rows_oof_Pooled_RF_match": true,
+    "m2_rows_oof_Type-specific_RF_match": true,
+    "m2_rows_test_Pooled_RF_match": true,
+    "m2_rows_test_Type-specific_RF_match": true
+  },
+  "max_abs_day_difference_vs_member2_rows": {
+    "oof_Pooled RF": 8.881784197001252e-15,
+    "oof_Type-specific RF": 1.2434497875801753e-14,
+    "test_Pooled RF": 1.0658141036401503e-14,
+    "test_Type-specific RF": 8.881784197001252e-15
+  }
+}

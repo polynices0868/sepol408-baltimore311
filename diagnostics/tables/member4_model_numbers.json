@@ -1,0 +1,166 @@
+{
+ "by_type": [
+  {
+   "request_group": "ALL",
+   "n": 3207,
+   "rmse_log": 1.106,
+   "r2_log": 0.142,
+   "mae_days": 11.218,
+   "medae_days": 1.39,
+   "bias_days": -9.15
+  },
+  {
+   "request_group": "pothole",
+   "n": 1496,
+   "rmse_log": 0.433,
+   "r2_log": 0.242,
+   "mae_days": 1.106,
+   "medae_days": 0.373,
+   "bias_days": -0.545
+  },
+  {
+   "request_group": "streetlight_bge",
+   "n": 1650,
+   "rmse_log": 1.478,
+   "r2_log": 0.048,
+   "mae_days": 20.488,
+   "medae_days": 3.027,
+   "bias_days": -17.014
+  },
+  {
+   "request_group": "streetlight_city",
+   "n": 61,
+   "rmse_log": 0.771,
+   "r2_log": 0.118,
+   "mae_days": 8.466,
+   "medae_days": 0.65,
+   "bias_days": -7.485
+  }
+ ],
+ "bge_miss": [
+  {
+   "bucket": "Closed within 7 days",
+   "requests": 1188,
+   "mean_actual_days": 1.11,
+   "mean_pred_days": 3.43,
+   "median_abs_err_days": 2.31,
+   "share": 0.72
+  },
+  {
+   "bucket": "7\u201330 days",
+   "requests": 226,
+   "mean_actual_days": 17.6,
+   "mean_pred_days": 3.72,
+   "median_abs_err_days": 13.52,
+   "share": 0.137
+  },
+  {
+   "bucket": "Over 30 days",
+   "requests": 236,
+   "mean_actual_days": 121.46,
+   "mean_pred_days": 4.1,
+   "median_abs_err_days": 65.17,
+   "share": 0.143
+  }
+ ],
+ "bge_pred_max_days": 12.7,
+ "bge_pred_p90_days": 5.3,
+ "importance": [
+  {
+   "input": "request_group",
+   "rmse_increase": 0.1297,
+   "sd": 0.0067,
+   "subset": "All test requests"
+  },
+  {
+   "input": "season",
+   "rmse_increase": 0.0309,
+   "sd": 0.005,
+   "subset": "All test requests"
+  },
+  {
+   "input": "weekday",
+   "rmse_increase": 0.022,
+   "sd": 0.0018,
+   "subset": "All test requests"
+  },
+  {
+   "input": "time_of_day",
+   "rmse_increase": 0.0111,
+   "sd": 0.0015,
+   "subset": "All test requests"
+  },
+  {
+   "input": "origin",
+   "rmse_increase": 0.0047,
+   "sd": 0.0012,
+   "subset": "All test requests"
+  },
+  {
+   "input": "pct_families_under50k",
+   "rmse_increase": 0.008,
+   "sd": 0.0013,
+   "subset": "All test requests"
+  },
+  {
+   "input": "pct_black_nonhispanic",
+   "rmse_increase": 0.0087,
+   "sd": 0.0017,
+   "subset": "All test requests"
+  },
+  {
+   "input": "pct_hispanic",
+   "rmse_increase": 0.0068,
+   "sd": 0.001,
+   "subset": "All test requests"
+  },
+  {
+   "input": "request_group",
+   "rmse_increase": 0.0,
+   "sd": 0.0,
+   "subset": "BGE test requests"
+  },
+  {
+   "input": "season",
+   "rmse_increase": 0.0353,
+   "sd": 0.0069,
+   "subset": "BGE test requests"
+  },
+  {
+   "input": "weekday",
+   "rmse_increase": 0.0083,
+   "sd": 0.0026,
+   "subset": "BGE test requests"
+  },
+  {
+   "input": "time_of_day",
+   "rmse_increase": 0.0061,
+   "sd": 0.002,
+   "subset": "BGE test requests"
+  },
+  {
+   "input": "origin",
+   "rmse_increase": 0.0053,
+   "sd": 0.0019,
+   "subset": "BGE test requests"
+  },
+  {
+   "input": "pct_families_under50k",
+   "rmse_increase": 0.01,
+   "sd": 0.0026,
+   "subset": "BGE test requests"
+  },
+  {
+   "input": "pct_black_nonhispanic",
+   "rmse_increase": 0.0098,
+   "sd": 0.0028,
+   "subset": "BGE test requests"
+  },
+  {
+   "input": "pct_hispanic",
+   "rmse_increase": 0.0079,
+   "sd": 0.0024,
+   "subset": "BGE test requests"
+  }
+ ]
+}

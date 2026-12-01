@@ -1,0 +1,9 @@
+{
+  "best_cv": "Type-specific RF",
+  "best_mean": 1.0832413148618314,
+  "best_se": 0.010808482044060114,
+  "threshold": 1.0940497969058915,
+  "selected": "Pooled RF",
+  "rule": "Lowest mean CV log RMSE; select simplest model within one standard error of minimum, using predefined MODELS ordering. Heuristic, not significance test.",
+  "test_note": "Previously examined reconstructed test set; not independent blind test."
+}

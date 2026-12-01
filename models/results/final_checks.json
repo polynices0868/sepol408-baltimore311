@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "input_rows": 16032,
+  "shared_tracts_random_split": 198,
+  "oof_fold_ids_match": true,
+  "per_type_metrics_match": true,
+  "no_acs_aggregate_match": true,
+  "no_acs_fold_evaluations": 25,
+  "note": "No direct target or preprocessing leakage found in inspected code. Same-year random splits, retrospective ACS, reused test set, and selected closed cases limit interpretation."
+}

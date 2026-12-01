@@ -1,0 +1,7 @@
+request_group,cluster,test_requests,median_abs_err_days,mean_abs_err_days,mean_bias_days,rmse_log,share_actual_over_30d
+pothole,"A. Majority-Black, higher poverty",693.0,0.302,1.406,-0.903,0.454,0.001
+pothole,"B. Lower poverty, mostly non-Black",668.0,0.403,0.787,-0.214,0.392,0.001
+pothole,C. Hispanic enclave,135.0,0.498,1.143,-0.35,0.507,0.0
+streetlight_bge,"A. Majority-Black, higher poverty",918.0,3.056,20.454,-16.975,1.479,0.146
+streetlight_bge,"B. Lower poverty, mostly non-Black",643.0,2.963,19.947,-16.423,1.468,0.137
+streetlight_bge,C. Hispanic enclave,89.0,2.499,24.748,-21.688,1.544,0.157

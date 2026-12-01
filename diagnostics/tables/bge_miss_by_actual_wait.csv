@@ -1,0 +1,4 @@
+bucket,requests,mean_actual_days,mean_pred_days,median_abs_err_days,share
+Closed within 7 days,1188,1.11,3.43,2.31,0.72
+7–30 days,226,17.6,3.72,13.52,0.137
+Over 30 days,236,121.46,4.1,65.17,0.143

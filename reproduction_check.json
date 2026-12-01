@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-02",
+  "environment": {
+    "platform": "Windows",
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.16.3",
+    "matplotlib": "3.11.0"
+  },
+  "inputs": "Bundled reduced snapshot and fixed split.",
+  "runs": {
+    "verify": {
+      "exit_code": 0,
+      "summary": {
+        "mode": "verify",
+        "selected": "Pooled RF",
+        "pooled_cv_log_rmse": 1.0840744102222457,
+        "type_specific_cv_log_rmse": 1.0832413148618314,
+        "pooled_test_mae_days": 11.217808870411044,
+        "type_median_test_mae_days": 11.069123203928909,
+        "bge_test_mae_days": 20.48797688439715
+      },
+      "model_alignment": "PASS",
+      "forest_crosscheck": "PASS",
+      "identical_source_tables": {
+        "eda": 6,
+        "community": 6,
+        "cluster": 3,
+        "disparity": 2
+      },
+      "disparity_tables_regenerated": 2
+    },
+    "refit": {
+      "exit_code": 0,
+      "summary": {
+        "mode": "refit",
+        "selected": "Pooled RF",
+        "pooled_cv_log_rmse": 1.0840530195689813,
+        "type_specific_cv_log_rmse": 1.0833114447490622,
+        "pooled_test_mae_days": 11.218561050154792,
+        "type_median_test_mae_days": 11.069123203928909,
+        "bge_test_mae_days": 20.48930060128553
+      },
+      "model_alignment": "PASS",
+      "forest_crosscheck": "PASS",
+      "identical_source_tables": {
+        "eda": 6,
+        "community": 6,
+        "cluster": 3
+      },
+      "disparity_tables_regenerated": 2
+    }
+  },
+  "submitted_vs_refit_max_pooled_test_difference_days": 0.33951818281128165
+}
