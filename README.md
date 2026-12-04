@@ -1,10 +1,30 @@
-# Baltimore 311 closure times
+# Baltimore 311 Closure Times
 
-SE POL 408 final project. We studied time to closure for pothole, BGE streetlight and city streetlight requests filed with Baltimore 311 in 2025. We measured time from filing to the city's recorded closure. The records do not establish when a repair crew finished the work.
+**Group 2 | SE POL 408 final project**
 
-## Run the analysis
+We studied time to closure for pothole, BGE streetlight and city streetlight requests filed with Baltimore 311 in 2025. We measured time from filing to the city's recorded closure. The records do not establish when a repair crew finished the work.
 
-From the directory containing this README, with Python 3.12 or 3.13 in an activated virtual environment, run:
+## Get the data
+
+Download and extract the [project ZIP](https://github.com/polynices0868/sepol408-baltimore311/archive/refs/heads/main.zip), clone this repository, or extract the submitted code ZIP. Open the folder containing this README. All three copies include the same inputs: `data/snapshot.zip` contains the frozen 311 and census tables, and each notebook's `data/` folder contains its model input and split assignments. The analysis reads these local files directly. The original data sources are listed under **Data and public access** below.
+
+## Run the notebooks in order
+
+Use a fresh working copy because the notebooks write tables and figures into their own folders. From the folder containing this README, activate a Python 3.12 or 3.13 environment and run:
+
+```sh
+python -m pip install -r requirements.txt jupyterlab
+python -m jupyterlab
+```
+
+The requirements file pins NumPy, pandas, SciPy, scikit-learn and Matplotlib. In JupyterLab, use a kernel from the same environment. Open each notebook from its own folder, choose **Restart Kernel and Run All Cells**, and let it finish before opening the next one.
+
+1. [Pooled models and baselines](models/Member2.ipynb) runs from `models/`. It builds the shared folds, fits and compares models, and writes the predictions and checks to `models/results/`.
+2. [Forests by service type](type_comparison/Member3.ipynb) runs from `type_comparison/`. It fits the service-specific forests and compares their predictions with the results from the first notebook.
+
+## Check or rebuild the full project
+
+To check the submitted numbers or rebuild the analysis including the descriptive tables and community diagnostics, run these commands from the folder containing this README:
 
 ```sh
 python -m pip install -r requirements.txt
@@ -27,9 +47,7 @@ python reproduce.py refit --out ../baltimore-refit
 | Where does the pooled forest miss? | `diagnostics/tables/final_model_error_by_type.csv`, `bge_miss_by_actual_wait.csv` and `permutation_importance_test.csv` in the same folder |
 | How do the mix of requests and model errors differ across tract groups? | `diagnostics/reuse_junzhe_clusters.py`, `diagnostics/disparity_by_tract_type.py` and the `wait_by_junzhe_cluster`, `request_mix_by_junzhe_cluster` and `disparity_error_by_tract_type*` tables |
 
-The two modeling folders include the original method specifications and companion notebooks. Open a notebook with its own folder as working directory. Each model fits preprocessing inside training folds. Use the command-line runner to rebuild every component in sequence. The member-level copies of the input data, split manifest and shared functions preserve the original notebook layouts.
-
-For an interactive session, install JupyterLab with `python -m pip install jupyterlab` in the same environment. After a successful `refit --out ../baltimore-refit`, start JupyterLab in that output directory so the notebooks write to a working copy. Run `models/Member2.ipynb` before `type_comparison/Member3.ipynb` to compare predictions produced in the same environment.
+Both modeling folders include the original method specifications. Each model fits preprocessing inside its training fold.
 
 ## Data and public access
 
